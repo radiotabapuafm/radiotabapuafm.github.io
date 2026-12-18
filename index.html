@@ -413,7 +413,7 @@ details.rules li{color:var(--muted);margin-bottom:7px}
   .mini-player,.play-btn,.toast{transition:none}
 }
 </style>
-</head>
+<link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#F9A825"><link rel="apple-touch-icon" href="icon-192.png"></head>
 <body>
 <a class="skip-link" href="#ouvir">Ir direto para o player</a>
 
@@ -1780,5 +1780,5 @@ var WEATHER=[
 })();
 
 </script>
-</body>
+<script>if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js')}</script></body>
 </html>
